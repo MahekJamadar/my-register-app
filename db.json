@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "L9WrzXYkJcg",
+      "name": "kartika",
+      "email": "kar22@gmail.com"
+    },
+    {
+      "id": "oPKa6zQG_Ig",
+      "name": "Mahek",
+      "email": "mahekjamadar45@gmail.com"
+    },
+    {
+      "id": "RIwic7dK-IU",
+      "name": "divya",
+      "email": "divya@gmail.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
